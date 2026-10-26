@@ -15,10 +15,11 @@
 \alias{sundaytempairport}
 \alias{tempkent}
 \alias{tempairport}
+\alias{SAtemp}
 \docType{data}
 \title{Temperatures in South Australia}
 \description{
-These data sets consist of half-hourly temperatures measured at Kent Town and Adelaide airport from Sunday to Saturday in Adelaide between 6/7/1997 and 31/3/2007. 
+These data sets consist of half-hourly temperatures measured at Kent Town and Adelaide Airport from Sunday to Saturday between 6 July, 1997 and 31 March, 2007. 
 }
 \usage{
 data(mondaytempkent)
@@ -42,12 +43,13 @@ data(tempairport)
 An object of class \code{sfts}.
 }
 \details{
-In Adelaide, the electricity demands in summer are very volatile and highly dependent on their associated temperatures. 
-Analyses were performed to test whether, under different temperature scenarios, there will be enough capacity 
-to satisfy the demands. 
+In Adelaide, the electricity demands in summer are very volatile and highly dependent on the associated temperatures. Analyses were performed to test whether, under different temperature scenarios, there will be enough capacity to satisfy the electricity demands. 
 }
 \source{
-L. Magnano and J. Boland and R. Hyndman (2008) "Generation of symthetic sequences of half-hourly temperature", \emph{Environmetrics}, \bold{19}(8), 818-835.
+Derived from the data used in Magnano et al. (2008); see References.
+}
+\references{
+L. Magnano and J. Boland and R. Hyndman (2008) "Generation of synthetic sequences of half-hourly temperature", \emph{Environmetrics}, \bold{19}(8), 818-835.
 }
 \examples{
 plot(mondaytempkent)

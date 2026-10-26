@@ -35,14 +35,43 @@
 \description{
 Age-specific mortality rates for Australia and Australian states.
 }
+\usage{
+data(ausmale)
+data(ausfemale)
+data(austotal)
+data(nswmale)
+data(nswfemale)
+data(nswtotal)
+data(vicmale)
+data(vicfemale)
+data(victotal)
+data(qldmale)
+data(qldfemale)
+data(qldtotal)
+data(samale)
+data(safemale)
+data(satotal)
+data(wamale)
+data(wafemale)
+data(watotal)
+data(ntmale)
+data(ntfemale)
+data(ntotal)
+data(actmale)
+data(actfemale)
+data(actotal)
+data(tasmale)
+data(tasfemale)
+data(tastotal)
+}
 \details{
-The following data sets are included:
+The following datasets are included:
 
-\code{ausmale}: Australia male log mortality rates (1901-2003).
+\code{ausmale}: Australian male log mortality rates (1901-2003).
 
-\code{ausfemale}: Australia female log mortality rates (1901-2003).
+\code{ausfemale}: Australian female log mortality rates (1901-2003).
 
-\code{austotal}: Australia total log mortality rates (1901-2003).
+\code{austotal}: Australian total log mortality rates (1901-2003).
 
 \code{nswmale}: New South Wales male log mortality rates (1901-2003).
 
@@ -92,21 +121,18 @@ The following data sets are included:
 
 \code{tastotal}: Tasmania total mortality rates (1901-2003).
 
-Mortality rates are in logarithm form for Australia, New South Wales, Victoria, Queensland, South Australia, and Western Australia.
+Mortality rates are in logarithmic form for Australia, New South Wales, Victoria, Queensland, South Australia, and Western Australia.
 
-Mortality rates without log transformation are: Northern Territory, Australian Captial Territory and Tasmania. These three states have either missing data or zero mortality rates. 
+Mortality rates are given without log transformation for the Northern Territory, the Australian Capital Territory, and Tasmania, because these three regions have either missing data or zero mortality rates. 
 
-All data are from v3.2b of the Australian Demographic Data Bank released 10 February 2005.
+All data are from v3.2b of the Australian Demographic Data Bank released on 10 February 2005.
 }
-
 \format{
 An object of class \code{fts}.
 }
-
 \source{
 The Australian Demographic Data Bank (courtesy of Len Smith).
 }
-
 \author{Rob J Hyndman}
 \examples{
 plot(victotal)
@@ -118,8 +144,8 @@ R. J. Hyndman and M. S. Ullah (2007) "Robust forecasting of mortality and fertil
 
 R. J. Hyndman and H. Booth (2008) "Stochastic population forecasts using functional data models for mortality, fertility and migration", \emph{International Journal of Forecasting}, \bold{24}(3), 323-342.
 
-R. J. Hyndman and H. Shang (2009) "Functional time series forecasting" (with discussion), \emph{Journal of the Korean Statistical Society}, \bold{38}(3), 199-221.
+R. J. Hyndman and H. L. Shang (2009) "Forecasting functional time series (with discussion)", \emph{Journal of the Korean Statistical Society}, \bold{38}(3), 199-221.
 
-J-M. Chiou and H-G. Muller (2009) "Modeling hazard rates as functional data for the analysis of cohort lifetables and mortality forecasting", \emph{Journal of the American Statistical Association}, \bold{104}(486), 572-585.
+J-M. Chiou and H-G. M\"uller (2009) "Modeling hazard rates as functional data for the analysis of cohort lifetables and mortality forecasting", \emph{Journal of the American Statistical Association}, \bold{104}(486), 572-585.
 }
-\keyword{data}
+\keyword{datasets}

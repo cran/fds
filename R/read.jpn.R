@@ -9,7 +9,7 @@ read.jpn <- function (region,  label = region)
     pop <- try(read.table(path, skip = 2, header = TRUE, na.strings = "."),
                TRUE)
     if(inherits(pop, "try-error"))
-        stop("Exposures file not found at www.mortality.org")
+        stop("Exposures file not found at the Japanese Human Mortality Database")
     obj <- list(type = "mortality", label = label, lambda = 0)
     obj$year <- sort(unique(mx[, 1]))
     n <- length(obj$year)

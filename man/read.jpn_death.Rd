@@ -1,7 +1,7 @@
 \name{read.jpn_death}
 \alias{read.jpn_death}
 \title{
-Function to read data sets from the Japanese Human Mortality Database
+Function to read datasets from the Japanese Human Mortality Database
 }
 \description{
 This function allows users to read death counts from the Japanese Human Mortality Database
@@ -14,7 +14,7 @@ read.jpn_death(region, label = region)
   \item{label}{Name of the prefecture in Japan}
 }
 \details{
-In order to use the data sets, users are required to acknowledge the Japanese Human Mortality Database (\url{https://www.ipss.go.jp/p-toukei/JMD/index-en.asp})
+In order to use the datasets, users are required to acknowledge the Japanese Human Mortality Database.
 }
 \value{
 A data frame of death counts, a data frame of population-at-risk
@@ -29,6 +29,8 @@ Han Lin Shang
 \code{\link[fds]{read.jpn}}
 }
 \examples{
+\donttest{
 Japan_count = read.jpn_death(region = "00", label = "Japan")
 }
-\keyword{datasets}
+}
+\keyword{utilities}

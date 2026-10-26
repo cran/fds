@@ -2,10 +2,10 @@
 \alias{SOI}
 \docType{data}
 \title{
-Annual Southern Oscillation Index (SOI) for the period 1900-2004.
+Annual Southern Oscillation Index (SOI) for the period 1900-2004
 }
 \description{
-Annual measures on Southern Oscillation Index (SOI): observed annual cycles in period 1900-2004.
+Annual measures of the Southern Oscillation Index (SOI): monthly SOI values, with each curve representing one year.
 }
 \usage{
 data(SOI)
@@ -14,7 +14,7 @@ data(SOI)
 An object of class \code{fts}.
 }
 \source{
-The data are available at the Australian Bureau of Meteorology.
+The data are available at the Australian Bureau of Meteorology (\url{https://www.bom.gov.au/}).
 }
 \examples{
 plot(SOI)

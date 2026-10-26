@@ -1,11 +1,9 @@
 \name{ECBYieldcurve}
 \alias{ECBYieldcurve}
 \docType{data}
-\title{
-Yield curve data spot rate 
-}
+\title{Euro area yield curve spot rates}
 \description{
-Provided by European Central Bank, this data set contains daily yield curve spot rate from 29/12/2006 to 24/07/2009 for government bond, nominal, all triple AAA issued companies,with maturity term at 3, 6 months and 1 to 30 years.
+Provided by the European Central Bank, this data set contains daily yield curve spot rates from 29 December 2006 to 24 July 2009 for nominal AAA-rated Euro area central government bonds, with maturities of 3 and 6 months and 1 to 30 years.
 }
 \usage{
 data(ECBYieldcurve)
@@ -14,7 +12,7 @@ data(ECBYieldcurve)
 An object of class \code{fts}.
 }
 \note{
-We thank Mr Sergio S. Guirreri for the permission to re-distribute this data set.
+We thank Mr. Sergio S. Guirreri for the permission to redistribute this data set.
 }
 \source{
 European Central Bank: \url{https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html}.

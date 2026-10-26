@@ -5,8 +5,7 @@
 \docType{data}
 \title{Octane content spectrometric data}
 \description{
-This data set comprises spectra from 60 gasoline samples, measured in 2 nm intervals from
-900 to 1700 nm. The response variable is the octane numbers of the samples.
+This data set comprises spectra from 60 gasoline samples, measured in 2 nm intervals from 900 to 1700 nm. The response variable is the octane number of each sample.
 }
 \usage{
 data(Octanespectrum)
@@ -20,10 +19,10 @@ Octanevalues is a numeric object.
 \references{
 J. H. Kalivas (1997) "Two data sets of near infrared spectra", \emph{Chemometrics and Intelligent Laboratory Systems}, \bold{37}(2), 255-259.
 
-P. Reiss and T. Odgen (2008) "Smoothing parameter selection for a class of semiparametric linear models", \emph{Journal of Royal Statistical Society: Series B}, \bold{71}(2), 505-523.
+P. T. Reiss and R. T. Ogden (2009) "Smoothing parameter selection for a class of semiparametric linear models", \emph{Journal of the Royal Statistical Society: Series B}, \bold{71}(2), 505-523.
 }
 \note{
-We thank Professor John Kalivas for the permission to re-distribute this data set.
+We thank Professor John Kalivas for the permission to redistribute this data set.
 }
 \examples{
 plot(Octanespectrum)

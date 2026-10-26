@@ -1,3 +1,4 @@
+\encoding{UTF-8}
 \name{Spanishmigration}
 \alias{femalemigration}
 \alias{malemigration}
@@ -5,8 +6,7 @@
 \docType{data}
 \title{Spanish migration from 1999 to 2003}
 \description{
-This data set consists of migration number (in thousands) in Spain from 1999 to 2003. 
-This data set contains the migration rates of 9 age groups, namely 0-9, 10-15, 16-19, 20-29, 30-39, 40-49, 50-59, 60-65, and 65+ for both females and males.
+This data set consists of migration numbers (in thousands) in Spain from 1999 to 2003. This data set contains the migration data of 9 age groups, namely 0-9, 10-15, 16-19, 20-29, 30-39, 40-49, 50-59, 60-64, and 65+ for both females and males.
 }
 \usage{
 data(femalemigration)
@@ -16,13 +16,13 @@ data(malemigration)
 An object of class \code{fts}. 
 }
 \details{
-This data set was calculated at the time in accordance with the European studies of population (EAPS \url{https://www.eaps.nl}) methodology of 2002, which is hetergeneous with the results calculated using the methodology EAPS in 2005.
+This data set was calculated at the time in accordance with the European Association for Population Studies (EAPS \url{https://www.eaps.nl}) methodology of 2002, which is not comparable with results calculated using the 2005 EAPS methodology.
 }
 \source{
-Instituto Nacional de Estadistica website at \url{https://www.ine.es/en/}.
+Instituto Nacional de Estadística website at \url{https://www.ine.es/en/}.
 }
 \references{
-D. Reher and M. Requena (2009) "The national immigration survey of Spain. A new data source for migration studies in Europe", \emph{Demographic Research}, \bold{20}, 253-278. 
+D. Reher and M. Requena (2009) "The National Immigration Survey of Spain. A new data source for migration studies in Europe", \emph{Demographic Research}, \bold{20}, 253-278. 
 }
 \examples{
 plot(femalemigration)

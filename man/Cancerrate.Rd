@@ -1,9 +1,9 @@
 \name{Cancerrate}
 \alias{Cancerrate}
 \docType{data}
-\title{Breast Cancer Data}
+\title{Breast cancer rates}
 \description{
-Age-specific breast cancer rates for Australian females with 9 age groups (45-49, 50-54, 55-59, 60-64, 65-69, 70-74, 75-79, 80-84, 85+) from 1921 to 2001. 
+Age-specific breast cancer rates for Australian females with 9 age groups (45-49, 50-54, 55-59, 60-64, 65-69, 70-74, 75-79, 80-84, 85-89) from 1921 to 2001. 
 }
 \usage{
 data(Cancerrate)
