@@ -1,12 +1,12 @@
-6cd3aefb0ef4b48158c3cd015e93f3a6 *CHANGELOG
-cb5f2f1b860fe4ce8ae7d37152e6dc80 *DESCRIPTION
+047294bc1d7d1e98c0d945a0d96cf036 *CHANGELOG
+8d096de99120a6d515203dd1db076105 *DESCRIPTION
 b96d8f84974bb36bf236add28f323a98 *NAMESPACE
 32c9169a1d233e67b3b55ca4cfdb48c1 *R/hmd_login.R
 9742aadeab5dc10625d91154b5fe96db *R/hmdcountry.R
 00b00f1347b30b0e1747b5ab4cee0359 *R/hmdstatistic.R
 3be04959affb6160b7d228b7855f7b5e *R/read.hmd.R
-8bee72e35c4fd8a92860ed22f9924770 *R/read.jpn.R
-a4853c6dc3e7f01e207e9d86db3995ae *R/read.jpn_death.R
+a94aba6c3e2d577c647fb0f9d0b4b468 *R/read.jpn.R
+9dd14be078e954584f0a754fff516167 *R/read.jpn_death.R
 add7192ad256a928eb69fa30286343d3 *data/Cancerrate.rda
 dc992d0d9f543beda0cc69d88913b45a *data/ECBYieldcurve.rda
 dbf30369da293bbc0c56d5ac1d47988f *data/Electricityconsumption.rda
@@ -105,5 +105,5 @@ ca290758081badcc434ecca52381c10d *man/Spanishmigration.Rd
 b77d7eef4448a5639e0fe6743d2d0db2 *man/hmdcountry.Rd
 0fc56c31d845fc25be3aa2505e619462 *man/hmdstatistic.Rd
 4a4647ab5ff58d023b183163b8208d2d *man/read.hmd.Rd
-7dda612cd61a887d843a2ee73229e998 *man/read.jpn.Rd
-3fde679b1185fab919455c9216b25b55 *man/read.jpn_death.Rd
+ed82f04286a6d0cde3f910ba676f587b *man/read.jpn.Rd
+02698cfa0193229e4b8183b3417c1d85 *man/read.jpn_death.Rd

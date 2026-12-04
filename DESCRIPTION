@@ -1,8 +1,8 @@
 Package: fds
 Type: Package
 Title: Functional Data Sets
-Version: 2.0
-Date: 2026-10-26
+Version: 2.1
+Date: 2026-12-04
 Depends: R (>= 3.5.0), rainbow
 Imports: httr, utils
 LazyLoad: yes
@@ -17,9 +17,9 @@ Maintainer: Han Lin Shang <hanlin.shang@mq.edu.au>
 Description: Functional data sets, covering demography, chemometrics, climate, electricity consumption, and finance.
 License: GPL (>= 2)
 NeedsCompilation: no
-Packaged: 2026-10-26 07:12:29 UTC; hanlinshang
+Packaged: 2026-12-03 22:46:02 UTC; mq20178348
 Author: Han Lin Shang [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-1769-6430>),
   Rob J. Hyndman [aut] (ORCID: <https://orcid.org/0000-0002-2140-5352>)
 Repository: CRAN
-Date/Publication: 2026-10-26 17:00:02 UTC
+Date/Publication: 2026-12-04 14:50:02 UTC

@@ -29,8 +29,6 @@ Han Lin Shang
 \code{\link[fds]{read.jpn}}
 }
 \examples{
-\donttest{
-Japan_count = read.jpn_death(region = "00", label = "Japan")
-}
+Japan_count <- read.jpn_death(region = "00", label = "Japan")
 }
 \keyword{utilities}

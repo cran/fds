@@ -1,11 +1,12 @@
 read.jpn <- function (region,  label = region) 
 {
-    path <- paste("https://www.ipss.go.jp/p-toukei/JMD_004_002/", region, "/STATS/",   "Mx_1x1.txt", sep = "")
+    options(HTTPUserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
+    path <- paste("https://www.ipss.go.jp/p-toukei/JMD/", region, "/STATS/",   "Mx_1x1.txt", sep = "")
     mx <- try(read.table(path, skip = 2, header = TRUE, na.strings = "."),
               TRUE)
     if(inherits(mx, "try-error"))
         stop("Connection error at the Japanese Human Mortality Database.")
-    path <- paste("https://www.ipss.go.jp/p-toukei/JMD_004_002/", region, "/STATS/",   "Exposures_1x1.txt", sep = "")
+    path <- paste("https://www.ipss.go.jp/p-toukei/JMD/", region, "/STATS/",   "Exposures_1x1.txt", sep = "")
     pop <- try(read.table(path, skip = 2, header = TRUE, na.strings = "."),
                TRUE)
     if(inherits(pop, "try-error"))
