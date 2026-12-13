@@ -1,9 +1,9 @@
 Package: fds
 Type: Package
 Title: Functional Data Sets
-Version: 2.1
-Date: 2026-12-04
-Depends: R (>= 3.5.0), rainbow
+Version: 2.2
+Date: 2026-12-13
+Depends: R (>= 4.0.0), rainbow
 Imports: httr, utils
 LazyLoad: yes
 LazyData: yes
@@ -12,14 +12,14 @@ ByteCompile: TRUE
 Authors@R: c(
 	person("Han Lin", "Shang", email="hanlin.shang@mq.edu.au", role=c("aut", "cre", "cph"), comment = c(ORCID = "0000-0003-1769-6430")),
 	person("Rob J.", "Hyndman", role='aut', comment = c(ORCID = "0000-0002-2140-5352"))
-	)    
+	) 
 Maintainer: Han Lin Shang <hanlin.shang@mq.edu.au>
-Description: Functional data sets, covering demography, chemometrics, climate, electricity consumption, and finance.
+Description: Provides functional data sets from demography, chemometrics, climate, electricity demand and finance, together with functions to download mortality data from the Human Mortality Database and the Japanese Mortality Database.
 License: GPL (>= 2)
 NeedsCompilation: no
-Packaged: 2026-12-03 22:46:02 UTC; mq20178348
+Packaged: 2026-12-13 09:27:14 UTC; hanlinshang
 Author: Han Lin Shang [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-1769-6430>),
   Rob J. Hyndman [aut] (ORCID: <https://orcid.org/0000-0002-2140-5352>)
 Repository: CRAN
-Date/Publication: 2026-12-04 14:50:02 UTC
+Date/Publication: 2026-12-13 10:40:02 UTC

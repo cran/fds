@@ -1,11 +1,10 @@
 \name{hmdstatistic}
 \alias{hmdstatistic}
 \title{
-Function to read a bundle of data sets from the Human Mortality Database
+Download one HMD series for all countries
 }
 \description{
-This function returns a list of all the countries currently available in the HMD, 
-related to a specified data type.
+Downloads one type of data (e.g., mortality rates) for every country in a built-in list of HMD country codes, and returns the results as a list.
 }
 \usage{
 hmdstatistic(sex, type = c("birth count", "death count", "population", "exposure", 
@@ -13,15 +12,15 @@ hmdstatistic(sex, type = c("birth count", "death count", "population", "exposure
 }
 \arguments{
   \item{sex}{Possible options are "Male", "Female", "Total".}
-  \item{type}{Type of data.}
-  \item{username}{Authenticate username.}
-  \item{password}{Authenticate password.}
+  \item{type}{Type of data to download: one of "birth count", "death count", "population", "exposure", "mortality rate" or "life expectancy".}
+  \item{username}{E-mail address registered with the HMD.}
+  \item{password}{Password for the HMD account.}
 }
 \details{
 In order to read the data sets, users are required to create an account via the HMD website (\url{https://www.mortality.org/}) and obtain a valid username and password. 
 }
 \value{
-List of objects of class \code{fts}.
+A list of objects of class \code{fts}, named by HMD country code.
 }
 \author{
 Han Lin Shang and Rob J Hyndman

@@ -2,12 +2,10 @@
 \alias{fds-package}                    
 \docType{package}
 \title{
-Functional data sets
+Functional Data Sets
 }
 \description{
-This package contains a collection of functional time series, sliced functional time series, and functional data sets. 
-A functional time series is a special type of functional data observed over time. 
-A sliced functional time series is obtained by dividing a univariate time series into consecutive segments (e.g., days), each treated as a curve. 
+This package contains a collection of functional time series, sliced functional time series, and functional data sets. It also provides functions for downloading data from the Human Mortality Database and the Japanese Mortality Database. A functional time series is a special type of functional data observed over time. A sliced functional time series is obtained by dividing a univariate time series into consecutive segments (e.g., days), each treated as a curve.
 }
 \author{
 Han Lin Shang and Rob J Hyndman
@@ -22,5 +20,3 @@ R. J. Hyndman and H. L. Shang (2009) "Forecasting functional time series (with d
 H. L. Shang and R. J. Hyndman (2011) "Nonparametric time series forecasting with dynamic updating", \emph{Mathematics and Computers in Simulation}, \bold{81}(7), 1310-1324.
 }
 \keyword{package}
-
-

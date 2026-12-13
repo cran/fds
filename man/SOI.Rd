@@ -2,10 +2,10 @@
 \alias{SOI}
 \docType{data}
 \title{
-Annual Southern Oscillation Index (SOI) for the period 1900-2004
+Monthly Southern Oscillation Index, 1900-2004
 }
 \description{
-Annual measures of the Southern Oscillation Index (SOI): monthly SOI values, with each curve representing one year.
+Monthly values of the Southern Oscillation Index (SOI) from 1900 to 2004, arranged as 105 curves (one per year) of 12 monthly values.
 }
 \usage{
 data(SOI)

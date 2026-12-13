@@ -1,26 +1,25 @@
 \name{hmdcountry}
 \alias{hmdcountry}
 \title{
-Function to read a bundle of data sets from the Human Mortality Database
+Download all HMD series for one country
 }
 \description{
-This function returns a list of relevant demographic data currently available in the HMD, 
-related to a specified country.
+Downloads births, deaths, population, exposures, death rates and period life expectancy at birth for one country from the HMD.
 }
 \usage{
 hmdcountry(Country, sex, username, password)
 }
 \arguments{
-  \item{Country}{A specified country.}
+  \item{Country}{HMD country code, e.g., "AUS".}
   \item{sex}{Possible options are "Male", "Female", "Total".}
-  \item{username}{Authenticate username.}
-  \item{password}{Authenticate password.}
+  \item{username}{E-mail address registered with the HMD.}
+  \item{password}{Password for the HMD account.}
 }
 \details{
-In order to read the data sets, users are required to create an account via the HMD website (\url{https://www.mortality.org/}), and obtain a valid username and password. 
+In order to read the data sets, users are required to create an account via the HMD website (\url{https://www.mortality.org/}). The username is the e-mail address registered with the HMD. 
 }
 \value{
-List of objects of class \code{fts}.
+A named list of six objects of class \code{fts}: Birthcount, Deathcount, Population, Exposure, Mortalityrate and Lifeexpectancy.
 }
 \author{
 Han Lin Shang and Rob J Hyndman

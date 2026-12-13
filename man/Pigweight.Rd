@@ -3,7 +3,8 @@
 \docType{data}
 \title{Pig weight data}
 \description{
-The pig weight dataset has 9 repeated weight measurements on 48 pigs.}
+Body weight of 48 pigs, each measured in nine successive weeks.
+}
 \usage{
 data(Pigweight)
 }
@@ -19,10 +20,10 @@ An object of class \code{\link[rainbow]{fds}}.
 P. J. Diggle, P. Heagerty, K.-Y. Liang and S. L. Zeger (2002) \emph{Analysis of Longitudinal Data}, 2nd edn, Oxford: Oxford University Press.
 }
 \references{
-D. Ruppert, M. Wand and R. Carroll (2003) \emph{Semiparametric Regression}, Cambridge: Cambridge University Press.
+D. Ruppert, M. P. Wand and R. Carroll (2003) \emph{Semiparametric Regression}, Cambridge: Cambridge University Press.
 }
 \note{
-We thank Professor Matt Wand for permission to redistribute this dataset.
+We thank Professor Matt Wand for permission to redistribute this data set.
 }
 \examples{
 plot(Pigweight)

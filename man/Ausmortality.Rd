@@ -30,10 +30,10 @@
 
 \docType{data}
 
-\title{Australia and Australian state mortality rates}
+\title{Mortality Rates for Australia and its States and Territories}
 
 \description{
-Age-specific mortality rates for Australia and Australian states.
+Age-specific mortality rates for Australia and its states and territories, 1901-2003.
 }
 \usage{
 data(ausmale)
@@ -65,7 +65,7 @@ data(tasfemale)
 data(tastotal)
 }
 \details{
-The following datasets are included:
+The following data sets are included:
 
 \code{ausmale}: Australian male log mortality rates (1901-2003).
 
@@ -121,14 +121,14 @@ The following datasets are included:
 
 \code{tastotal}: Tasmania total mortality rates (1901-2003).
 
-Mortality rates are in logarithmic form for Australia, New South Wales, Victoria, Queensland, South Australia, and Western Australia.
+Mortality rates are in logarithmic form for Australia, New South Wales, Victoria, Queensland, South Australia, and Western Australia. They may contain some missing (NA) or infinite (-inf, from zero rates) values, mainly in the early years.
 
 Mortality rates are given without log transformation for the Northern Territory, the Australian Capital Territory, and Tasmania, because these three regions have either missing data or zero mortality rates. 
 
 All data are from v3.2b of the Australian Demographic Data Bank released on 10 February 2005.
 }
 \format{
-An object of class \code{fts}.
+Each object is of class \code{fts}: ages 0-100 (x) by years 1901-2003 (time), so y is a 101 x 103 matrix.
 }
 \source{
 The Australian Demographic Data Bank (courtesy of Len Smith).
@@ -138,7 +138,7 @@ The Australian Demographic Data Bank (courtesy of Len Smith).
 plot(victotal)
 }
 \references{
-H. Booth and R. J. Hyndman and L. Tickle and P. De Jong (2006) "Lee-Carter mortality forecasting: A multi-country comparison of variants and extensions", \emph{Demographic Research}, \bold{15}, 289-310.
+H. Booth, R. J. Hyndman, L. Tickle and P. De Jong (2006) "Lee-Carter mortality forecasting: A multi-country comparison of variants and extensions", \emph{Demographic Research}, \bold{15}, 289-310.
 
 R. J. Hyndman and M. S. Ullah (2007) "Robust forecasting of mortality and fertility rates: A functional data approach", \emph{Computational Statistics and Data Analysis}, \bold{51}(10), 4942-4956.
 
@@ -146,6 +146,6 @@ R. J. Hyndman and H. Booth (2008) "Stochastic population forecasts using functio
 
 R. J. Hyndman and H. L. Shang (2009) "Forecasting functional time series (with discussion)", \emph{Journal of the Korean Statistical Society}, \bold{38}(3), 199-221.
 
-J-M. Chiou and H-G. M\"uller (2009) "Modeling hazard rates as functional data for the analysis of cohort lifetables and mortality forecasting", \emph{Journal of the American Statistical Association}, \bold{104}(486), 572-585.
+J-M. Chiou and H-G. Muller (2009) "Modeling hazard rates as functional data for the analysis of cohort lifetables and mortality forecasting", \emph{Journal of the American Statistical Association}, \bold{104}(486), 572-585.
 }
 \keyword{datasets}

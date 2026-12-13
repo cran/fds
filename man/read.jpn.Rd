@@ -1,33 +1,31 @@
 \name{read.jpn}
 \alias{read.jpn}
 \title{
-Function to read datasets from the Japanese Human Mortality Database}
+Read Death Rates from the Japanese Mortality Database (JMD)
+}
 \description{
-This function allows users to read death rates from the Japanese Human Mortality Database.
+Downloads death rates and exposures for Japan or one of its prefectures from the Japanese Mortality Database (JMD).
 }
 \usage{
 read.jpn(region, label = region)
 }
 \arguments{
-  \item{region}{Two-digit prefecture code as a character string (e.g., "00" for all of Japan)}
-  \item{label}{Name of the prefecture in Japan}
+  \item{region}{Two-digit prefecture code as a character string (e.g., "00" for all of Japan).}
+  \item{label}{Label stored in the returned object; defaults to region.}
 }
 \details{
-In order to use the datasets, users are required to acknowledge the Japanese Human Mortality Database.
+Users of these data should acknowledge the Japanese Mortality Database (JMD).
 }
 \value{
-A list of two data frames: Deaths (death counts) and pop (exposures)
+A list with components type, label, lambda, year, age, rate and pop. rate and pop are lists (female, male, total) of age-by-year matrices of death rates and exposures.
 }
 \references{
-H. L. Shang and R. J. Hyndman (2017), ''Grouped functional time series forecasting: An application to age-specific mortality rates'', \emph{Journal of Computational and Graphical Statistics}, \bold{26}(2), 330-343.
+H. L. Shang and R. J. Hyndman (2017), "Grouped functional time series forecasting: An application to age-specific mortality rates", \emph{Journal of Computational and Graphical Statistics}, \bold{26}(2), 330-343.
 }
 \author{
 Han Lin Shang
 }
 \seealso{
 \code{\link[fds]{read.jpn_death}}
-}
-\examples{
-Japan_rate <- read.jpn(region = "00", label = "Japan")
 }
 \keyword{utilities}
